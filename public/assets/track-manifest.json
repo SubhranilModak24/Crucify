@@ -1,0 +1,772 @@
+[
+  {
+    "id": "32 Bore.mp3",
+    "filename": "32 Bore.mp3",
+    "url": "/assets/music/32 Bore.mp3",
+    "title": "32 Bore",
+    "artist": "CashBoy",
+    "album": "32 Bore",
+    "duration": 184.032,
+    "art": "/assets/art/32 Bore_art.jpg"
+  },
+  {
+    "id": "9:45.mp3",
+    "filename": "9:45.mp3",
+    "url": "/assets/music/9:45.mp3",
+    "title": "9:45",
+    "artist": "Prabh Singh",
+    "album": "9:45",
+    "duration": 117.648,
+    "art": "/assets/art/9:45_art.jpg"
+  },
+  {
+    "id": "Aaj Sajeya.mp3",
+    "filename": "Aaj Sajeya.mp3",
+    "url": "/assets/music/Aaj Sajeya.mp3",
+    "title": "Aaj Sajeya",
+    "artist": "Goldie Sohel",
+    "album": "Aaj Sajeya",
+    "duration": 229.224,
+    "art": "/assets/art/Aaj Sajeya_art.jpg"
+  },
+  {
+    "id": "Admirin' You (feat. Preston Pablo).mp3",
+    "filename": "Admirin' You (feat. Preston Pablo).mp3",
+    "url": "/assets/music/Admirin' You (feat. Preston Pablo).mp3",
+    "title": "Admirin' You (feat. Preston Pablo)",
+    "artist": "Karan Aujla",
+    "album": "Admirin' You (feat. Preston Pablo)",
+    "duration": 214.776,
+    "art": "/assets/art/Admirin' You (feat. Preston Pablo)_art.jpg"
+  },
+  {
+    "id": "Ambarsariya.mp3",
+    "filename": "Ambarsariya.mp3",
+    "url": "/assets/music/Ambarsariya.mp3",
+    "title": "Ambarsariya",
+    "artist": "Sona Mohapatra",
+    "album": "Ambarsariya",
+    "duration": 248.208,
+    "art": "/assets/art/Ambarsariya_art.jpg"
+  },
+  {
+    "id": "Beast Mode (From \"Beast\").mp3",
+    "filename": "Beast Mode (From \"Beast\").mp3",
+    "url": "/assets/music/Beast Mode (From \"Beast\").mp3",
+    "title": "Beast Mode (From \"Beast\")",
+    "artist": "Anirudh Ravichander",
+    "album": "Beast Mode (From \"Beast\")",
+    "duration": 220.392,
+    "art": "/assets/art/Beast Mode (From \"Beast\")_art.jpg"
+  },
+  {
+    "id": "Boyfriend.mp3",
+    "filename": "Boyfriend.mp3",
+    "url": "/assets/music/Boyfriend.mp3",
+    "title": "Boyfriend",
+    "artist": "Karan Aujla",
+    "album": "Boyfriend",
+    "duration": 160.824,
+    "art": "/assets/art/Boyfriend_art.jpg"
+  },
+  {
+    "id": "By My Side.mp3",
+    "filename": "By My Side.mp3",
+    "url": "/assets/music/By My Side.mp3",
+    "title": "By My Side",
+    "artist": "AP Dhillon",
+    "album": "By My Side",
+    "duration": 176.064,
+    "art": "/assets/art/By My Side_art.jpg"
+  },
+  {
+    "id": "Cheques.mp3",
+    "filename": "Cheques.mp3",
+    "url": "/assets/music/Cheques.mp3",
+    "title": "Cheques",
+    "artist": "Shubh",
+    "album": "Cheques",
+    "duration": 183.792,
+    "art": "/assets/art/Cheques_art.jpg"
+  },
+  {
+    "id": "Desi Kalakaar.mp3",
+    "filename": "Desi Kalakaar.mp3",
+    "url": "/assets/music/Desi Kalakaar.mp3",
+    "title": "Desi Kalakaar",
+    "artist": "Yo Yo Honey Singh",
+    "album": "Desi Kalakaar",
+    "duration": 253.392,
+    "art": "/assets/art/Desi Kalakaar_art.jpg"
+  },
+  {
+    "id": "Dhurandhar - Title Track.mp3",
+    "filename": "Dhurandhar - Title Track.mp3",
+    "url": "/assets/music/Dhurandhar - Title Track.mp3",
+    "title": "Dhurandhar - Title Track",
+    "artist": "Shashwat Sachdev",
+    "album": "Dhurandhar - Title Track",
+    "duration": 155.616,
+    "art": "/assets/art/Dhurandhar - Title Track_art.jpg"
+  },
+  {
+    "id": "Dil Diyan Gallan.mp3",
+    "filename": "Dil Diyan Gallan.mp3",
+    "url": "/assets/music/Dil Diyan Gallan.mp3",
+    "title": "Dil Diyan Gallan",
+    "artist": "Atif Aslam",
+    "album": "Dil Diyan Gallan",
+    "duration": 214.584,
+    "art": "/assets/art/Dil Diyan Gallan_art.jpg"
+  },
+  {
+    "id": "Dil Nu.mp3",
+    "filename": "Dil Nu.mp3",
+    "url": "/assets/music/Dil Nu.mp3",
+    "title": "Dil Nu",
+    "artist": "AP Dhillon",
+    "album": "Dil Nu",
+    "duration": 233.712,
+    "art": "/assets/art/Dil Nu_art.jpg"
+  },
+  {
+    "id": "Excuses.mp3",
+    "filename": "Excuses.mp3",
+    "url": "/assets/music/Excuses.mp3",
+    "title": "Excuses",
+    "artist": "AP Dhillon",
+    "album": "Excuses",
+    "duration": 176.28,
+    "art": "/assets/art/Excuses_art.jpg"
+  },
+  {
+    "id": "Falak Tu Garaj Tu.mp3",
+    "filename": "Falak Tu Garaj Tu.mp3",
+    "url": "/assets/music/Falak Tu Garaj Tu.mp3",
+    "title": "Falak Tu Garaj Tu",
+    "artist": "Suchetha Basrur",
+    "album": "Falak Tu Garaj Tu",
+    "duration": 170.688,
+    "art": "/assets/art/Falak Tu Garaj Tu_art.jpg"
+  },
+  {
+    "id": "For A Reason.mp3",
+    "filename": "For A Reason.mp3",
+    "url": "/assets/music/For A Reason.mp3",
+    "title": "For A Reason",
+    "artist": "Karan Aujla",
+    "album": "For A Reason",
+    "duration": 180.024,
+    "art": "/assets/art/For A Reason_art.jpg"
+  },
+  {
+    "id": "Gali Gali.mp3",
+    "filename": "Gali Gali.mp3",
+    "url": "/assets/music/Gali Gali.mp3",
+    "title": "Gali Gali",
+    "artist": "Neha Kakkar",
+    "album": "Gali Gali",
+    "duration": 174.744,
+    "art": "/assets/art/Gali Gali_art.jpg"
+  },
+  {
+    "id": "Gallan 4.mp3",
+    "filename": "Gallan 4.mp3",
+    "url": "/assets/music/Gallan 4.mp3",
+    "title": "Gallan 4",
+    "artist": "Talwiinder",
+    "album": "Gallan 4",
+    "duration": 195.384,
+    "art": "/assets/art/Gallan 4_art.jpg"
+  },
+  {
+    "id": "Hawa Banke.mp3",
+    "filename": "Hawa Banke.mp3",
+    "url": "/assets/music/Hawa Banke.mp3",
+    "title": "Hawa Banke",
+    "artist": "Darshan Raval",
+    "album": "Hawa Banke",
+    "duration": 172.032,
+    "art": "/assets/art/Hawa Banke_art.jpg"
+  },
+  {
+    "id": "Heeriye (feat. Arijit Singh).mp3",
+    "filename": "Heeriye (feat. Arijit Singh).mp3",
+    "url": "/assets/music/Heeriye (feat. Arijit Singh).mp3",
+    "title": "Heeriye (feat. Arijit Singh)",
+    "artist": "Jasleen Royal",
+    "album": "Heeriye (feat. Arijit Singh)",
+    "duration": 194.904,
+    "art": "/assets/art/Heeriye (feat. Arijit Singh)_art.jpg"
+  },
+  {
+    "id": "High On You.mp3",
+    "filename": "High On You.mp3",
+    "url": "/assets/music/High On You.mp3",
+    "title": "High On You",
+    "artist": "Jind Universe",
+    "album": "High On You",
+    "duration": 140.28,
+    "art": "/assets/art/High On You_art.jpg"
+  },
+  {
+    "id": "Ho Jaane Do Aar Paar.mp3",
+    "filename": "Ho Jaane Do Aar Paar.mp3",
+    "url": "/assets/music/Ho Jaane Do Aar Paar.mp3",
+    "title": "Ho Jaane Do Aar Paar",
+    "artist": "Ananya Bhat",
+    "album": "Ho Jaane Do Aar Paar",
+    "duration": 210.336,
+    "art": "/assets/art/Ho Jaane Do Aar Paar_art.jpg"
+  },
+  {
+    "id": "Hustle & Dreams.mp3",
+    "filename": "Hustle & Dreams.mp3",
+    "url": "/assets/music/Hustle & Dreams.mp3",
+    "title": "Hustle & Dreams",
+    "artist": "Seasha",
+    "album": "Hustle & Dreams",
+    "duration": 256.968,
+    "art": "/assets/art/Hustle & Dreams_art.jpg"
+  },
+  {
+    "id": "I Know, You Know.mp3",
+    "filename": "I Know, You Know.mp3",
+    "url": "/assets/music/I Know, You Know.mp3",
+    "title": "I Know, You Know",
+    "artist": "AREM",
+    "album": "I Know, You Know",
+    "duration": 146.232,
+    "art": "/assets/art/I Know, You Know_art.jpg"
+  },
+  {
+    "id": "Ijazat.mp3",
+    "filename": "Ijazat.mp3",
+    "url": "/assets/music/Ijazat.mp3",
+    "title": "Ijazat",
+    "artist": "Falak Shabbir",
+    "album": "Ijazat",
+    "duration": 215.16,
+    "art": "/assets/art/Ijazat_art.jpg"
+  },
+  {
+    "id": "Insane.mp3",
+    "filename": "Insane.mp3",
+    "url": "/assets/music/Insane.mp3",
+    "title": "Insane",
+    "artist": "AP Dhillon",
+    "album": "Insane",
+    "duration": 206.088,
+    "art": "/assets/art/Insane_art.jpg"
+  },
+  {
+    "id": "Ishq Jalakar - Karvaan (From \"Dhurandhar\").mp3",
+    "filename": "Ishq Jalakar - Karvaan (From \"Dhurandhar\").mp3",
+    "url": "/assets/music/Ishq Jalakar - Karvaan (From \"Dhurandhar\").mp3",
+    "title": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "artist": "Shashwat Sachdev",
+    "album": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+    "duration": 250.896,
+    "art": "/assets/art/Ishq Jalakar - Karvaan (From \"Dhurandhar\")_art.jpg"
+  },
+  {
+    "id": "Ishqa Ve.mp3",
+    "filename": "Ishqa Ve.mp3",
+    "url": "/assets/music/Ishqa Ve.mp3",
+    "title": "Ishqa Ve",
+    "artist": "Zeeshan Ali",
+    "album": "Ishqa Ve",
+    "duration": 207.144,
+    "art": "/assets/art/Ishqa Ve_art.jpg"
+  },
+  {
+    "id": "Jay-Jaykara.mp3",
+    "filename": "Jay-Jaykara.mp3",
+    "url": "/assets/music/Jay-Jaykara.mp3",
+    "title": "Jay-Jaykara",
+    "artist": "Kailash Kher",
+    "album": "Jay-Jaykara",
+    "duration": 211.944,
+    "art": "/assets/art/Jay-Jaykara_art.jpg"
+  },
+  {
+    "id": "Jhol - Acoustic.mp3",
+    "filename": "Jhol - Acoustic.mp3",
+    "url": "/assets/music/Jhol - Acoustic.mp3",
+    "title": "Jhol - Acoustic",
+    "artist": "Maanu",
+    "album": "Jhol - Acoustic",
+    "duration": 277.632,
+    "art": "/assets/art/Jhol - Acoustic_art.jpg"
+  },
+  {
+    "id": "Jogi.mp3",
+    "filename": "Jogi.mp3",
+    "url": "/assets/music/Jogi.mp3",
+    "title": "Jogi",
+    "artist": "thiarajxtt",
+    "album": "Jogi",
+    "duration": 174.456,
+    "art": "/assets/art/Jogi_art.jpg"
+  },
+  {
+    "id": "Junoon.mp3",
+    "filename": "Junoon.mp3",
+    "url": "/assets/music/Junoon.mp3",
+    "title": "Junoon",
+    "artist": "Mitraz",
+    "album": "Junoon",
+    "duration": 191.136,
+    "art": "/assets/art/Junoon_art.jpg"
+  },
+  {
+    "id": "Khayaal.mp3",
+    "filename": "Khayaal.mp3",
+    "url": "/assets/music/Khayaal.mp3",
+    "title": "Khayaal",
+    "artist": "Talwiinder",
+    "album": "Khayaal",
+    "duration": 162.048,
+    "art": "/assets/art/Khayaal_art.jpg"
+  },
+  {
+    "id": "Kinni Kinni.mp3",
+    "filename": "Kinni Kinni.mp3",
+    "url": "/assets/music/Kinni Kinni.mp3",
+    "title": "Kinni Kinni",
+    "artist": "Diljit Dosanjh",
+    "album": "Kinni Kinni",
+    "duration": 213.384,
+    "art": "/assets/art/Kinni Kinni_art.jpg"
+  },
+  {
+    "id": "Kokh Ke Rath Mein.mp3",
+    "filename": "Kokh Ke Rath Mein.mp3",
+    "url": "/assets/music/Kokh Ke Rath Mein.mp3",
+    "title": "Kokh Ke Rath Mein",
+    "artist": "Ananya Bhat",
+    "album": "Kokh Ke Rath Mein",
+    "duration": 160.008,
+    "art": "/assets/art/Kokh Ke Rath Mein_art.jpg"
+  },
+  {
+    "id": "Kya Baat Ay.mp3",
+    "filename": "Kya Baat Ay.mp3",
+    "url": "/assets/music/Kya Baat Ay.mp3",
+    "title": "Kya Baat Ay",
+    "artist": "Harrdy Sandhu",
+    "album": "Kya Baat Ay",
+    "duration": 179.472,
+    "art": "/assets/art/Kya Baat Ay_art.jpg"
+  },
+  {
+    "id": "LAAVAN.mp3",
+    "filename": "LAAVAN.mp3",
+    "url": "/assets/music/LAAVAN.mp3",
+    "title": "LAAVAN",
+    "artist": "Jasmine Sandlas",
+    "album": "LAAVAN",
+    "duration": 185.088,
+    "art": "/assets/art/LAAVAN_art.jpg"
+  },
+  {
+    "id": "Lamberghini.mp3",
+    "filename": "Lamberghini.mp3",
+    "url": "/assets/music/Lamberghini.mp3",
+    "title": "Lamberghini",
+    "artist": "The Doorbeen",
+    "album": "Lamberghini",
+    "duration": 216.936,
+    "art": "/assets/art/Lamberghini_art.jpg"
+  },
+  {
+    "id": "Laung Da Lashkara.mp3",
+    "filename": "Laung Da Lashkara.mp3",
+    "url": "/assets/music/Laung Da Lashkara.mp3",
+    "title": "Laung Da Lashkara",
+    "artist": "Mahalakshmi Iyer",
+    "album": "Laung Da Lashkara",
+    "duration": 304.512,
+    "art": "/assets/art/Laung Da Lashkara_art.jpg"
+  },
+  {
+    "id": "Lover.mp3",
+    "filename": "Lover.mp3",
+    "url": "/assets/music/Lover.mp3",
+    "title": "Lover",
+    "artist": "Diljit Dosanjh",
+    "album": "Lover",
+    "duration": 190.032,
+    "art": "/assets/art/Lover_art.jpg"
+  },
+  {
+    "id": "Malang Sajna.mp3",
+    "filename": "Malang Sajna.mp3",
+    "url": "/assets/music/Malang Sajna.mp3",
+    "title": "Malang Sajna",
+    "artist": "Sachet Tandon",
+    "album": "Malang Sajna",
+    "duration": 159.144,
+    "art": "/assets/art/Malang Sajna_art.jpg"
+  },
+  {
+    "id": "Mann Mera.mp3",
+    "filename": "Mann Mera.mp3",
+    "url": "/assets/music/Mann Mera.mp3",
+    "title": "Mann Mera",
+    "artist": "Gajendra Verma",
+    "album": "Mann Mera",
+    "duration": 228.024,
+    "art": "/assets/art/Mann Mera_art.jpg"
+  },
+  {
+    "id": "Master Coming.mp3",
+    "filename": "Master Coming.mp3",
+    "url": "/assets/music/Master Coming.mp3",
+    "title": "Master Coming",
+    "artist": "Anirudh Ravichander",
+    "album": "Master Coming",
+    "duration": 228.288,
+    "art": "/assets/art/Master Coming_art.jpg"
+  },
+  {
+    "id": "Mehabooba.mp3",
+    "filename": "Mehabooba.mp3",
+    "url": "/assets/music/Mehabooba.mp3",
+    "title": "Mehabooba",
+    "artist": "Ananya Bhat",
+    "album": "Mehabooba",
+    "duration": 212.28,
+    "art": "/assets/art/Mehabooba_art.jpg"
+  },
+  {
+    "id": "Na Ja.mp3",
+    "filename": "Na Ja.mp3",
+    "url": "/assets/music/Na Ja.mp3",
+    "title": "Na Ja",
+    "artist": "Pav Dharia",
+    "album": "Na Ja",
+    "duration": 208.032,
+    "art": "/assets/art/Na Ja_art.jpg"
+  },
+  {
+    "id": "Nasha.mp3",
+    "filename": "Nasha.mp3",
+    "url": "/assets/music/Nasha.mp3",
+    "title": "Nasha",
+    "artist": "Talwiinder",
+    "album": "Nasha",
+    "duration": 189.408,
+    "art": "/assets/art/Nasha_art.jpg"
+  },
+  {
+    "id": "Nit Khair Manga.mp3",
+    "filename": "Nit Khair Manga.mp3",
+    "url": "/assets/music/Nit Khair Manga.mp3",
+    "title": "Nit Khair Manga",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Nit Khair Manga",
+    "duration": 220.8,
+    "art": "/assets/art/Nit Khair Manga_art.jpg"
+  },
+  {
+    "id": "No Love.mp3",
+    "filename": "No Love.mp3",
+    "url": "/assets/music/No Love.mp3",
+    "title": "No Love",
+    "artist": "Shubh",
+    "album": "No Love",
+    "duration": 170.424,
+    "art": "/assets/art/No Love_art.jpg"
+  },
+  {
+    "id": "One Love.mp3",
+    "filename": "One Love.mp3",
+    "url": "/assets/music/One Love.mp3",
+    "title": "One Love",
+    "artist": "Shubh",
+    "album": "One Love",
+    "duration": 159.264,
+    "art": "/assets/art/One Love_art.jpg"
+  },
+  {
+    "id": "Out of Hibernation.mp3",
+    "filename": "Out of Hibernation.mp3",
+    "url": "/assets/music/Out of Hibernation.mp3",
+    "title": "Out of Hibernation",
+    "artist": "Prashant Pareek",
+    "album": "Out of Hibernation",
+    "duration": 173.712,
+    "art": "/assets/art/Out of Hibernation_art.jpg"
+  },
+  {
+    "id": "Persia.mp3",
+    "filename": "Persia.mp3",
+    "url": "/assets/music/Persia.mp3",
+    "title": "Persia",
+    "artist": "AREM",
+    "album": "Persia",
+    "duration": 136.824,
+    "art": "/assets/art/Persia_art.jpg"
+  },
+  {
+    "id": "Powerhouse (From \"Coolie The Powerhouse\") (Hindi).mp3",
+    "filename": "Powerhouse (From \"Coolie The Powerhouse\") (Hindi).mp3",
+    "url": "/assets/music/Powerhouse (From \"Coolie The Powerhouse\") (Hindi).mp3",
+    "title": "Powerhouse (From \"Coolie The Powerhouse\") (Hindi)",
+    "artist": "Anirudh Ravichander",
+    "album": "Powerhouse (From \"Coolie The Powerhouse\") (Hindi)",
+    "duration": 206.664,
+    "art": "/assets/art/Powerhouse (From \"Coolie The Powerhouse\") (Hindi)_art.jpg"
+  },
+  {
+    "id": "RUN THRU THE CITY.mp3",
+    "filename": "RUN THRU THE CITY.mp3",
+    "url": "/assets/music/RUN THRU THE CITY.mp3",
+    "title": "RUN THRU THE CITY",
+    "artist": "Dxvta",
+    "album": "RUN THRU THE CITY",
+    "duration": 164.04,
+    "art": "/assets/art/RUN THRU THE CITY_art.jpg"
+  },
+  {
+    "id": "Ramba Ho.mp3",
+    "filename": "Ramba Ho.mp3",
+    "url": "/assets/music/Ramba Ho.mp3",
+    "title": "Ramba Ho",
+    "artist": "Shashwat Sachdev",
+    "album": "Ramba Ho",
+    "duration": 0,
+    "art": "/assets/art/Ramba Ho_art.jpg"
+  },
+  {
+    "id": "Ranjheya Ve.mp3",
+    "filename": "Ranjheya Ve.mp3",
+    "url": "/assets/music/Ranjheya Ve.mp3",
+    "title": "Ranjheya Ve",
+    "artist": "Zain Zohaib",
+    "album": "Ranjheya Ve",
+    "duration": 278.52,
+    "art": "/assets/art/Ranjheya Ve_art.jpg"
+  },
+  {
+    "id": "Run Down The City - Monica.mp3",
+    "filename": "Run Down The City - Monica.mp3",
+    "url": "/assets/music/Run Down The City - Monica.mp3",
+    "title": "Run Down The City - Monica",
+    "artist": "Shashwat Sachdev",
+    "album": "Run Down The City - Monica",
+    "duration": 140.808,
+    "art": "/assets/art/Run Down The City - Monica_art.jpg"
+  },
+  {
+    "id": "Sab Ke Sapnon Ki.mp3",
+    "filename": "Sab Ke Sapnon Ki.mp3",
+    "url": "/assets/music/Sab Ke Sapnon Ki.mp3",
+    "title": "Sab Ke Sapnon Ki",
+    "artist": "Airaa Udupi",
+    "album": "Sab Ke Sapnon Ki",
+    "duration": 109.872,
+    "art": "/assets/art/Sab Ke Sapnon Ki_art.jpg"
+  },
+  {
+    "id": "Salaam Rocky Bhai.mp3",
+    "filename": "Salaam Rocky Bhai.mp3",
+    "url": "/assets/music/Salaam Rocky Bhai.mp3",
+    "title": "Salaam Rocky Bhai",
+    "artist": "Vijay Prakash",
+    "album": "Salaam Rocky Bhai",
+    "duration": 245.928,
+    "art": "/assets/art/Salaam Rocky Bhai_art.jpg"
+  },
+  {
+    "id": "Shararat.mp3",
+    "filename": "Shararat.mp3",
+    "url": "/assets/music/Shararat.mp3",
+    "title": "Shararat",
+    "artist": "Shashwat Sachdev",
+    "album": "Shararat",
+    "duration": 224.112,
+    "art": "/assets/art/Shararat_art.jpg"
+  },
+  {
+    "id": "Sheesha - Aakhya Mai Aakh Ghali Jo Bairan.mp3",
+    "filename": "Sheesha - Aakhya Mai Aakh Ghali Jo Bairan.mp3",
+    "url": "/assets/music/Sheesha - Aakhya Mai Aakh Ghali Jo Bairan.mp3",
+    "title": "Sheesha - Aakhya Mai Aakh Ghali Jo Bairan",
+    "artist": "Mitta Ror",
+    "album": "Sheesha - Aakhya Mai Aakh Ghali Jo Bairan",
+    "duration": 196.296,
+    "art": "/assets/art/Sheesha - Aakhya Mai Aakh Ghali Jo Bairan_art.jpg"
+  },
+  {
+    "id": "Sirra.mp3",
+    "filename": "Sirra.mp3",
+    "url": "/assets/music/Sirra.mp3",
+    "title": "Sirra",
+    "artist": "Guru Randhawa",
+    "album": "Sirra",
+    "duration": 146.256,
+    "art": "/assets/art/Sirra_art.jpg"
+  },
+  {
+    "id": "Softly.mp3",
+    "filename": "Softly.mp3",
+    "url": "/assets/music/Softly.mp3",
+    "title": "Softly",
+    "artist": "Karan Aujla",
+    "album": "Softly",
+    "duration": 170.952,
+    "art": "/assets/art/Softly_art.jpg"
+  },
+  {
+    "id": "Sultan.mp3",
+    "filename": "Sultan.mp3",
+    "url": "/assets/music/Sultan.mp3",
+    "title": "Sultan",
+    "artist": "Ananya Bhat",
+    "album": "Sultan",
+    "duration": 217.56,
+    "art": "/assets/art/Sultan_art.jpg"
+  },
+  {
+    "id": "Sulthan.mp3",
+    "filename": "Sulthan.mp3",
+    "url": "/assets/music/Sulthan.mp3",
+    "title": "Sulthan",
+    "artist": "Brijesh Shandilya",
+    "album": "Sulthan",
+    "duration": 225.552,
+    "art": "/assets/art/Sulthan_art.jpg"
+  },
+  {
+    "id": "Summer High.mp3",
+    "filename": "Summer High.mp3",
+    "url": "/assets/music/Summer High.mp3",
+    "title": "Summer High",
+    "artist": "AP Dhillon",
+    "album": "Summer High",
+    "duration": 177.432,
+    "art": "/assets/art/Summer High_art.jpg"
+  },
+  {
+    "id": "SuperModel.mp3",
+    "filename": "SuperModel.mp3",
+    "url": "/assets/music/SuperModel.mp3",
+    "title": "SuperModel",
+    "artist": "AREM",
+    "album": "SuperModel",
+    "duration": 161.664,
+    "art": "/assets/art/SuperModel_art.jpg"
+  },
+  {
+    "id": "Tareefan.mp3",
+    "filename": "Tareefan.mp3",
+    "url": "/assets/music/Tareefan.mp3",
+    "title": "Tareefan",
+    "artist": "QARAN",
+    "album": "Tareefan",
+    "duration": 128.928,
+    "art": "/assets/art/Tareefan_art.jpg"
+  },
+  {
+    "id": "Taylor Swift - Lover.mp3",
+    "filename": "Taylor Swift - Lover.mp3",
+    "url": "/assets/music/Taylor Swift - Lover.mp3",
+    "title": "Lover",
+    "artist": "Taylor Swift",
+    "album": "Lover",
+    "duration": 221.33551020408163,
+    "art": "/assets/art/Taylor Swift - Lover_art.jpg"
+  },
+  {
+    "id": "Teri Khair Mangdi.mp3",
+    "filename": "Teri Khair Mangdi.mp3",
+    "url": "/assets/music/Teri Khair Mangdi.mp3",
+    "title": "Teri Khair Mangdi",
+    "artist": "Bilal Saeed",
+    "album": "Teri Khair Mangdi",
+    "duration": 225.312,
+    "art": "/assets/art/Teri Khair Mangdi_art.jpg"
+  },
+  {
+    "id": "Thodi Si Daaru.mp3",
+    "filename": "Thodi Si Daaru.mp3",
+    "url": "/assets/music/Thodi Si Daaru.mp3",
+    "title": "Thodi Si Daaru",
+    "artist": "AP Dhillon",
+    "album": "Thodi Si Daaru",
+    "duration": 180.288,
+    "art": "/assets/art/Thodi Si Daaru_art.jpg"
+  },
+  {
+    "id": "Toofan.mp3",
+    "filename": "Toofan.mp3",
+    "url": "/assets/music/Toofan.mp3",
+    "title": "Toofan",
+    "artist": "Neat Ink",
+    "album": "Toofan",
+    "duration": 192.72,
+    "art": "/assets/art/Toofan_art.jpg"
+  },
+  {
+    "id": "Ve Haaniyaan.mp3",
+    "filename": "Ve Haaniyaan.mp3",
+    "url": "/assets/music/Ve Haaniyaan.mp3",
+    "title": "Ve Haaniyaan",
+    "artist": "Danny",
+    "album": "Ve Haaniyaan",
+    "duration": 240.024,
+    "art": "/assets/art/Ve Haaniyaan_art.jpg"
+  },
+  {
+    "id": "Waalian.mp3",
+    "filename": "Waalian.mp3",
+    "url": "/assets/music/Waalian.mp3",
+    "title": "Waalian",
+    "artist": "Harnoor",
+    "album": "Waalian",
+    "duration": 218.568,
+    "art": "/assets/art/Waalian_art.jpg"
+  },
+  {
+    "id": "Wavy.mp3",
+    "filename": "Wavy.mp3",
+    "url": "/assets/music/Wavy.mp3",
+    "title": "Wavy",
+    "artist": "Karan Aujla",
+    "album": "Wavy",
+    "duration": 161.04,
+    "art": "/assets/art/Wavy_art.jpg"
+  },
+  {
+    "id": "White Brown Black.mp3",
+    "filename": "White Brown Black.mp3",
+    "url": "/assets/music/White Brown Black.mp3",
+    "title": "White Brown Black",
+    "artist": "Avvy Sra",
+    "album": "White Brown Black",
+    "duration": 176.04,
+    "art": "/assets/art/White Brown Black_art.jpg"
+  },
+  {
+    "id": "Winning Speech.mp3",
+    "filename": "Winning Speech.mp3",
+    "url": "/assets/music/Winning Speech.mp3",
+    "title": "Winning Speech",
+    "artist": "Karan Aujla",
+    "album": "Winning Speech",
+    "duration": 227.472,
+    "art": "/assets/art/Winning Speech_art.jpg"
+  },
+  {
+    "id": "With You.mp3",
+    "filename": "With You.mp3",
+    "url": "/assets/music/With You.mp3",
+    "title": "With You",
+    "artist": "AP Dhillon",
+    "album": "With You",
+    "duration": 154.584,
+    "art": "/assets/art/With You_art.jpg"
+  }
+]
